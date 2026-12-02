@@ -7,7 +7,7 @@
 <p align="center"><b>Link in. Video out.</b><br>A simple video and music downloader for Windows.</p>
 
 <p align="center">
-  <a href="https://github.com/Slax135/video-downloader/releases/latest/download/VideoDownloader-Setup.exe"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/Slax135/PasteGrab/releases/latest/download/VideoDownloader-Setup.exe"><b>⬇ Download for Windows</b></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 ## Install
 
-1. [Download the installer](https://github.com/Slax135/video-downloader/releases/latest/download/VideoDownloader-Setup.exe) and open it.
+1. [Download the installer](https://github.com/Slax135/PasteGrab/releases/latest/download/VideoDownloader-Setup.exe) and open it.
 2. Windows may show **"Windows protected your PC"**, because the installer does not have a paid code-signing certificate. If you downloaded it from this page, click **More info → Run anyway**.
 3. Follow the installer. Tick **Install / update the download tools** if this is your first time.
 
